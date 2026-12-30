@@ -1,4 +1,3 @@
-# hospital-management-sql-analysis
 # Hospital Management Analytics using MySQL
 
 ## Project Overview
